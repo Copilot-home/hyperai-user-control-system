@@ -1,0 +1,2 @@
+# The coordination ledger is append-only; keep both sides of a concurrent append on merge.
+coordination/ledger.jsonl merge=union
